@@ -4,8 +4,13 @@
   "version": "v2.1.1",
   "commit_sha": "9c523527deddd31d7e022f5db65ccdf3954d32c5",
   "url": "https://github.com/martincostello/benchmarkdotnet-results-publisher",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/martincostello/benchmarkdotnet-results-publisher/v2.1.1/sha256-d575527eee7de6a33650e20863e4370917750be7c7ae8e24dc5bb965e2dcd36b.tar.gz",
+    "sha256": "d575527eee7de6a33650e20863e4370917750be7c7ae8e24dc5bb965e2dcd36b",
+    "size_bytes": 1221568
+  }
 }
